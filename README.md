@@ -1,145 +1,101 @@
 # Pharmacy Sales & Profitability Analysis
+
 ## Project Overview
 
-This project analyzes pharmacy sales data to uncover the key drivers of revenue, profitability, and operational efficiency across multiple countries and store formats.
+This project explores the sales and profitability performance of a European pharmacy chain across 2024–2025 using Microsoft Power BI.
 
-Rather than focusing solely on revenue growth, the analysis identifies where profit is truly generated, how store strategy impacts margins, and what product mix drives sustainable performance.
+The dashboard provides insights into revenue performance, product profitability, geographical trends, pharmacy performance and customer purchasing patterns to support data-driven business decisions.
 
-## Data Sources
+## Business Objectives
 
-Dataset: Pharmacy Sales & Profitability Dataset
-Source: Onyx Data Challenge
+The analysis aims to:
 
-The dataset includes transaction-level sales data, product categories, store attributes, promotion flags, and financial metrics (revenue, cost, profit).
+- Evaluate overall sales and profitability performance.
+- Identify top-performing countries and pharmacies.
+- Analyse revenue contribution across pharmacy types and store sizes.
+- Evaluate product and brand performance.
+- Compare generic and non-generic product revenue.
+- Assess the contribution of promotional activities to sales.
+- Identify opportunities for revenue growth and margin improvement.
 
-## Tools
+## Tools & Technologies
 
-Microsoft Power BI
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Modelling
+- Data Visualization
 
-DAX (advanced KPI calculations)
+## Dashboard Pages
 
-Power Query
+### 1. Executive Overview
+- Revenue, units sold, margin and margin percentage.
+- Monthly revenue trends.
+- Top 10 pharmacies by revenue.
+- Revenue distribution by country, pharmacy type and product category.
 
-Star Schema Data Modeling
+### 2. Geographical Analysis
+- Revenue and margin performance by country.
+- Profitability across pharmacy types.
+- Revenue by store size.
+- Geographical performance of individual pharmacies.
 
-## Data Cleaning / Preparation
+### 3. Product Analysis
+- Generic versus non-generic product performance.
+- Revenue from promotional and non-promotional sales.
+- Top-performing brands.
+- Product-level sales and margin analysis.
+- Revenue, margin and margin percentage by category.
 
-To ensure analytical accuracy and scalability:
+## Key Performance Indicators
 
-- Cleaned and standardized product, country, and store fields
+| KPI | Result |
+|---|---:|
+| Total Revenue | €8.6M |
+| Total Units Sold | 446K |
+| Total Margin | €2.42M |
+| Margin Percentage | 28.04% |
 
-- Built a structured star schema model
+## Key Business Insights
 
-- Created calculated columns for margin and profitability analysis
+1. **Geographical Performance:** Germany leads country revenue with approximately €1.6M, followed by France (€1.4M) and Italy (€1.3M).
 
-- Developed DAX measures for:
+2. **Pharmacy Performance:** Urban pharmacies contribute 47.78% of total revenue, making them the largest revenue contributors.
 
-  - Revenue
+3. **Product Categories:** Prescription products generate the highest revenue (€2.8M), while Wellness and Personal Care deliver margins above 37%.
 
-  - Profit
+4. **Brand Performance:** AntiBioX leads brand revenue with approximately €726K, followed by GlucoSafe and NeuroMed.
 
-  - Profit Margin
+5. **Product Preference:** Non-generic products account for 83.25% of total revenue, indicating a strong revenue contribution from branded medications.
 
-   - Month-over-Month Growth
-
-    - Comparative KPIs
-
-This approach ensures the dashboard can support future scaling and deeper business analysis.
-
-## Exploratory Data Analysis
-
-I performed structured exploration to evaluate:
-
-- Revenue concentration by country
-
-- Store type and size performance
-
-- Margin comparison across categories
-
-- Brand vs generic contribution
-
-- Promotion effectiveness
-
-- Time-based performance trends
-
-## Data Analysis
-
-The final analysis focused on business decision-making by:
-
-- Comparing revenue vs profit vs margin
-
-- Identifying high-volume but low-margin categories
-
-- Evaluating operational efficiency by store size
-
-- Assessing geographical scalability opportunities
-
-- Measuring promotion dependency
-
-- Highlighting margin stability across pharmacy types
-
-The dashboard was designed to answer strategic, not just descriptive, questions.
-
-## Results and Findings
-Business Performance
-
-- €8.6M total revenue
-
-- €2.42M total profit
-
-- 28.04% stable profit margin
-
-- Consistent month-over-month growth
-
-Despite scaling revenue, profitability remained controlled — indicating strong cost management.
-
-### Geographical & Store Insights
-
-- Germany, France, and Italy generate over 50% of total revenue
-
-- Urban pharmacies drive the highest revenue volume
-
-- Profit margins are nearly identical across Urban, Suburban, and Rural stores
-
-Key Insight:
-Location influences sales volume, not profitability.
-
-### Store Size Performance
-
-- Medium-sized pharmacies generate the highest revenue (€3.8M)
-
-- They outperform both large and small stores
-
-## Key Insight:
-Medium stores achieve the strongest balance between scale and operational efficiency.
-
-### Product & Category Insights
-
-- Prescription products generate the highest revenue but the lowest margin (21.92%)
-
-- Wellness and Personal Care products deliver margins above 37%
-
-Key Insight:
-- High revenue does not equal high profitability.
-- Product mix optimization is critical for sustainable growth.
-
-### Brand & Promotion Impact
-
-- 83.25% of revenue comes from non-generic products
-
-- 89.45% of revenue is generated without promotions
-
-Key Insight:
-The business benefits from strong brand loyalty and low price sensitivity.
+6. **Promotional Performance:** Non-promotional transactions account for 89.45% of revenue.
 
 ## Business Recommendations
 
-Expand medium-sized urban pharmacies in high-performing regions
+- **Strengthen high-performing markets:** Investigate the factors driving revenue in Germany, France and Italy to identify strategies that can be replicated in other markets.
 
-Prioritize high-margin product categories
+- **Optimise pharmacy operations:** Examine the performance of urban pharmacies and identify opportunities to improve suburban and rural pharmacy revenue.
 
-Replicate high-margin country strategies in larger markets
+- **Improve product mix:** Explore growth opportunities in Wellness and Personal Care, which demonstrate strong margin performance.
 
-Reduce reliance on promotional discounting
+- **Review promotional strategies:** Evaluate promotional effectiveness to determine whether discounts are generating incremental revenue and profitability.
 
-Shift KPI tracking from “units sold” to “profit per product”
+- **Prioritise profitable brands:** Use brand-level performance to inform inventory planning, purchasing and product marketing strategies.
+
+## Dashboard Preview
+
+The dashboard contains three interactive pages covering executive performance, geographical analysis and product profitability.
+
+See the `Reports` folder for the complete PDF dashboard.
+
+## Project Deliverables
+
+- Interactive Power BI dashboard (.pbix)
+- Dashboard documentation (.pdf)
+- Business insights and recommendations
+- Data analysis and visualisation
+
+---
+
+**Author:** Kehinde Kilanko  
+**Focus:** Data Analytics | Business Intelligence | Power BI
